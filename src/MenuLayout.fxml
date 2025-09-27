@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="MenuController">
+   <children>
+      <ImageView fx:id="backgroundImage" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@introBack.jpg" />
+         </image>
+      </ImageView>
+      <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" StackPane.alignment="CENTER">
+         <children>
+            <Label text="MEMEGAME" textFill="WHITE">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="96.0" />
+               </font>
+               <padding>
+                  <Insets top="100.0" />
+               </padding>
+            </Label>
+            <Label fx:id="playButton" onMouseClicked="#changeSceneToStageSelection" onMouseDragged="#changeSceneToStageSelection" onMousePressed="#changeSceneToStageSelection" text="PLAY" textFill="WHITE">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="64.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="50.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="leaderboard" text="LEADERBOARD" textFill="WHITE" visible="false">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="64.0" />
+               </font>
+            </Label>
+            <Label fx:id="exit" text="EXIT" textFill="WHITE">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="64.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

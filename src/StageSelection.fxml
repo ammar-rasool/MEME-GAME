@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="900.0" prefWidth="1600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="StageSelectionController">
+   <children>
+      <ImageView fx:id="background" fitHeight="900.0" fitWidth="1600.0" pickOnBounds="true">
+         <image>
+            <Image url="@Space.png" />
+         </image>
+      </ImageView>
+      <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0">
+         <children>
+            <AnchorPane prefHeight="211.0" prefWidth="300.0">
+               <VBox.margin>
+                  <Insets right="1300.0" />
+               </VBox.margin>
+               <children>
+                  <Label fx:id="back" accessibleRole="BUTTON" contentDisplay="CENTER" layoutX="92.0" layoutY="55.0" onMouseClicked="#changeSceneToMenu" onMouseDragged="#changeSceneToMenu" onMousePressed="#changeSceneToMenu" text="←Back" textAlignment="CENTER" textFill="WHITE" underline="true">
+                     <font>
+                        <Font name="Comic Sans MS Bold" size="36.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <Label alignment="TOP_CENTER" contentDisplay="CENTER" text="Stage Selection" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="72.0" />
+               </font>
+               <padding>
+                  <Insets bottom="50.0" top="-100.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                     <children>
+                        <ImageView fx:id="image1" fitHeight="150.0" fitWidth="200.0" onMouseClicked="#changeSceneToPlayGame" onMouseDragged="#changeSceneToPlayGame" onMousePressed="#changeSceneToPlayGame" pickOnBounds="true">
+                           <image>
+                              <Image url="@1.jpg" />
+                           </image>
+                        </ImageView>
+                        <Label alignment="CENTER" contentDisplay="CENTER" text="Stage 1" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="24.0" />
+                           </font>
+                           <padding>
+                              <Insets top="25.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets right="50.0" />
+                     </padding>
+                  </VBox>
+                  <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                     <children>
+                        <ImageView fx:id="image2" fitHeight="150.0" fitWidth="200.0" onMouseClicked="#changeSceneToPlayGame" onMouseDragged="#changeSceneToPlayGame" onMousePressed="#changeSceneToPlayGame" pickOnBounds="true">
+                           <image>
+                              <Image url="@2.jpg" />
+                           </image>
+                        </ImageView>
+                        <Label contentDisplay="CENTER" text="Stage 2" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="24.0" />
+                           </font>
+                           <padding>
+                              <Insets top="25.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets right="50.0" />
+                     </padding>
+                  </VBox>
+                  <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                     <children>
+                        <ImageView fx:id="image3" fitHeight="150.0" fitWidth="200.0" onMouseClicked="#changeSceneToPlayGame" onMouseDragged="#changeSceneToPlayGame" onMousePressed="#changeSceneToPlayGame" pickOnBounds="true">
+                           <image>
+                              <Image url="@3.jpg" />
+                           </image>
+                        </ImageView>
+                        <Label text="Stage 3" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="24.0" />
+                           </font>
+                           <padding>
+                              <Insets top="25.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+               <padding>
+                  <Insets top="150.0" />
+               </padding>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>
